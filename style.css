@@ -3176,3 +3176,33 @@ h1.title1 {
 #activities-carousel .owl-pagination .owl-page:hover span {
     background: #fff;
 }
+
+/*----------------------------------------*/
+/*  Gallery Carousel CSS
+/*----------------------------------------*/
+
+#gallery-carousel .item {
+    padding: 10px 15px;
+}
+
+#gallery-carousel .owl-controls {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#gallery-carousel .owl-pagination .owl-page span {
+    background: #ebebeb;
+    box-shadow: 0 0 0 3px #acacac inset;
+    border-radius: 50%;
+    display: block;
+    height: 13px;
+    width: 13px;
+    margin: 0 5px;
+    transition: all 0.3s ease;
+}
+
+#gallery-carousel .owl-pagination .owl-page.active span,
+#gallery-carousel .owl-pagination .owl-page:hover span {
+    background: #fff;
+    box-shadow: 0 0 0 3px #955c27 inset;
+}

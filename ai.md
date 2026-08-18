@@ -41,6 +41,23 @@
   - `js/main.js` — Added `#activities-carousel` Owl Carousel initializer after the existing people-say-slide carousel
   - `style.css` — Added carousel-specific CSS at the bottom (navigation buttons, pagination dots, responsive help-text width)
 
+#### ✅ Removed "Learn More" Buttons and Carousel Navigation
+- Removed all 5 `<a class="btn-sm bo-ra-3">Learn More</a>` links from the carousel cards in `index.html`.
+- Disabled the navigation arrows for `#activities-carousel` in `js/main.js` (`navigation: false`).
+- Keeps design cleaner and consistent — cards now show icon + title + description only, and users navigate via pagination dots or swiping.
+
+#### ✅ "Our Gallery" Section → Carousel Slider
+- **Section:** "Our Gallery" (`our-gallery` area, line ~650 in `index.html`)
+- **What Changed:**
+  - Removed the MixItUp category navigation filter (`<nav>...<ul><li class="filter">...`).
+  - Converted the 8-item grid into an **Owl Carousel slider** (`#gallery-carousel`).
+  - Carousel config: 4 items on desktop, 3 on small desktop, 2 on tablet, 1 on mobile.
+  - Kept consistent styling: added padding for items and themed pagination dots (matching the brand color `#955c27` on active).
+- **Files Modified:**
+  - `index.html` — Replaced grid markup and removed nav.
+  - `js/main.js` — Removed `$("#gallery-filter").mixitup` and added `$("#gallery-carousel").owlCarousel`.
+  - `style.css` — Appended styling for the `#gallery-carousel` items and pagination dots.
+
 #### ✅ Created `ai.md`
 - This tracking file for project context, instructions, and change history
 

@@ -6,10 +6,21 @@
         meanMenuOpen: '<span class="menu-bar"></span>'
     });
 
-    /* Nivo slider  */
-    $("#gallery-filter").mixitup({
-        effects: ['fade', 'rotateZ'],
-        easing: 'snap'
+    /* Gallery carousel  */
+    $("#gallery-carousel").owlCarousel({
+        autoPlay: 4000,
+        items: 4,
+        itemsDesktop: [1199, 4],
+        itemsDesktopSmall: [980, 3],
+        itemsTablet: [768, 2],
+        itemsMobile: [479, 1],
+        slideSpeed: 800,
+        paginationSpeed: 800,
+        rewindSpeed: 1000,
+        navigation: false,
+        stopOnHover: true,
+        pagination: true,
+        scrollPerPage: false,
     });
 
     /* Nivo slider*/
