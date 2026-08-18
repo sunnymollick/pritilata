@@ -53,10 +53,11 @@
   - Converted the 8-item grid into an **Owl Carousel slider** (`#gallery-carousel`).
   - Carousel config: 4 items on desktop, 3 on small desktop, 2 on tablet, 1 on mobile.
   - Kept consistent styling: added padding for items and themed pagination dots (matching the brand color `#955c27` on active).
+  - **New:** Enforced a fixed image height (`220px` with `object-fit: cover`) to ensure perfect alignment and consistency across all carousel items regardless of original image aspect ratio.
 - **Files Modified:**
   - `index.html` — Replaced grid markup and removed nav.
   - `js/main.js` — Removed `$("#gallery-filter").mixitup` and added `$("#gallery-carousel").owlCarousel`.
-  - `style.css` — Appended styling for the `#gallery-carousel` items and pagination dots.
+  - `style.css` — Appended styling for the `#gallery-carousel` items, pagination dots, and image constraints.
 
 #### ✅ Created `ai.md`
 - This tracking file for project context, instructions, and change history

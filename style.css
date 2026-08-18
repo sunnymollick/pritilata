@@ -3185,6 +3185,12 @@ h1.title1 {
     padding: 10px 15px;
 }
 
+#gallery-carousel .gallery-image-and-text img {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
 #gallery-carousel .owl-controls {
     margin-top: 20px;
     text-align: center;
