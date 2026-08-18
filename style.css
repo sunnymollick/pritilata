@@ -3114,3 +3114,65 @@ h1.title1 {
 .mtb-20 {
     margin: 20px 0;
 }
+
+/*----------------------------------------*/
+/*  Activities Carousel CSS
+/*----------------------------------------*/
+
+#activities-carousel .item {
+    padding: 10px 15px;
+}
+
+#activities-carousel .single-help {
+    overflow: hidden;
+}
+
+#activities-carousel .help-text {
+    float: none;
+    width: auto;
+    overflow: hidden;
+}
+
+#activities-carousel .help-icon {
+    float: left;
+    margin-right: 20px;
+}
+
+#activities-carousel .owl-controls {
+    margin-top: 30px;
+    text-align: center;
+}
+
+#activities-carousel .owl-controls .owl-buttons div {
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    color: #fff;
+    display: inline-block;
+    font-size: 18px;
+    height: 40px;
+    line-height: 38px;
+    margin: 0 5px;
+    text-align: center;
+    transition: all 0.3s ease;
+    width: 40px;
+}
+
+#activities-carousel .owl-controls .owl-buttons div:hover {
+    background: rgba(255, 255, 255, 0.5);
+    border-color: #fff;
+}
+
+#activities-carousel .owl-pagination .owl-page span {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: block;
+    height: 12px;
+    width: 12px;
+    transition: all 0.3s ease;
+}
+
+#activities-carousel .owl-pagination .owl-page.active span,
+#activities-carousel .owl-pagination .owl-page:hover span {
+    background: #fff;
+}

@@ -162,6 +162,24 @@
         navigationText: ['<span class="icon-left-open"><i class="fa fa-chevron-left" aria-hidden="true"></i></span>', '<span class="icon-right-open"><i class="fa fa-chevron-right" aria-hidden="true"></i></span>']
     });
 
+    /*activities carousel*/
+    $("#activities-carousel").owlCarousel({
+        autoPlay: 4000,
+        items: 3,
+        itemsDesktop: [1199, 3],
+        itemsDesktopSmall: [980, 2],
+        itemsTablet: [768, 2],
+        itemsMobile: [479, 1],
+        slideSpeed: 800,
+        paginationSpeed: 800,
+        rewindSpeed: 1000,
+        navigation: false,
+        stopOnHover: true,
+        pagination: true,
+        scrollPerPage: false,
+        navigationText: ['<span class="icon-left-open"><i class="fa fa-chevron-left" aria-hidden="true"></i></span>', '<span class="icon-right-open"><i class="fa fa-chevron-right" aria-hidden="true"></i></span>']
+    });
+
     /* MailChimp*/
     $('#mc-form').ajaxChimp({
         language: 'en',
